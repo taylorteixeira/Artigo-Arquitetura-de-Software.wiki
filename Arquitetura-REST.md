@@ -1,33 +1,36 @@
-# Introdução
+## 1 INTRODUÇÃO
+Vinda para resolver alguns problemas que não eram tratados por outras arquiteturas e para facilitar o trabalho, compreensão e desempenho, foi criado uma nova arquitetura no mercado chamada de REST, que quer dizer em nossa língua Transferência de Estado Representacional. Esse novo modelo vei principalmente para os sistemas distribuídos, criada por Roy Fielding no ano de 2000. Essa organização foi baseada na formatação WWW (World Wide Web) e foi pensada para funcionar sem acarretar problemas com a estrutura que já era utilizada na web. Sem ter tantas das limitações de métodos anteriores como o SOAP, o REST permite o uso de um conjunto de restrições e diretrizes que já existem e que já ditam como os serviços web devem ser construídos, incluindo a comunicação de dados pela internet. Como é simples e flexível, acabou se tornando uma abordagem muito utilizada para a construção das novas APIs, fazendo com que a comunicação entre clientes e servidores sejam mais rápidas e eficientes que anteriormente.
 
-A Arquitetura REST (Representational State Transfer) é um estilo arquitetural para sistemas distribuídos, introduzido por Roy Fielding em sua tese de doutorado em 2000. REST é baseado nos princípios da World Wide Web e é projetado para funcionar com a infraestrutura existente da web. Ao contrário de um protocolo, REST é um conjunto de restrições e diretrizes que ditam como os serviços web devem ser construídos, incluindo a representação e transferência de dados pela internet.
+## 2 BENEFÍCIOS
+De acordo com Guilherme Lima, professor da plataforma Alura, uma das principais vantagens do sistema REST é a capacidade de o cliente acessar e renderizar os recursos no lado cliente de forma mais transparente. Além disso, o uso de formatos como XML, JSON, e imagens amplia sua versatilidade. REST também possibilita operações como adição, alteração e exclusão de registros, oferecendo grande flexibilidade para o desenvolvimento de aplicações.
 
-## Definição de REST e seu histórico
+## 3 DEFINIÇÕES E HISTÓRICO
+De acordo com Ivan de Souza, Rock Content, a arquitetura REST se baseia em cinco princípios fundamentais que definem sua estrutura e funcionamento, o que faz com que ela seja leve e eficiente para a web, o que ajuda na comunicação entre diferentes sistemas e o desenvolvimento de APIs mais escaláveis e flexíveis. São eles:
+**3.1	Stateles:** O servidor não mantém informações sobre as sessões dos clientes entre requisições. Cada solicitação do cliente contém todas as informações necessárias para o servidor processar a requisição.
 
-REST é um estilo arquitetural que se baseia em quatro princípios fundamentais:
+**3.2	Cacheable:** As respostas do servidor podem ser armazenadas em cache pelo cliente, melhorando o desempenho e reduzindo a carga no servidor.
 
-- **Statelessness**: O servidor não armazena informações sobre a sessão do cliente.
-- **Cacheability**: As respostas do servidor podem ser armazenadas em cache pelo cliente.
-- **Layered System**: O sistema é dividido em camadas, cada uma com sua própria responsabilidade.
-- **Hypermedia as the Engine of Application State (HATEOAS)**: As respostas do servidor podem conter links que descrevem operações ou etapas de fluxo de trabalho relevantes para o recurso em questão.
+**3.3	Layered System:**  Ela é composta por camadas, cada uma com responsabilidades distintas, aumentando a escalabilidade e a modularidade do sistema.
 
-## Diferença entre REST e outros estilos arquiteturais (SOAP, GraphQL, etc.)
+**3.4	Hypermedia as the Engine of Application State (HATEOAS):** As respostas do servidor podem conter links que descrevem operações ou etapas de fluxo de trabalho relacionadas ao recurso, permitindo uma navegação dinâmica pelo estado da aplicação.
 
-REST é frequentemente comparado a outros estilos arquiteturais, como **SOAP** e **GraphQL**.
+**3.5	Uniform Interface:** A configuração realizada em uma tela deve ser seguida e mantida nas próximas.
 
-- **SOAP** (Simple Object Access Protocol) é um protocolo de comunicação que define como os dados são estruturados e transferidos entre sistemas.
-- **GraphQL** é um estilo arquitetural que permite que os clientes especifiquem exatamente quais dados precisam, ao invés de receber uma resposta pré-definida.
+## 4 DIFERENÇA PARA OUTRAS ARQUITETURAS
+Comparando arquiteturas famosas com o REST podemos ter os seguintes resultados:
 
-### REST vs SOAP
+ **4.1. 	REST vs SOAP:** SOAP é um protocolo de comunicação que define como os dados devem ser estruturados e transferidos entre sistemas. Ao contrário de REST, que usa métodos HTTP simples (GET, POST, PUT, DELETE) e URLs para expor recursos, SOAP utiliza uma estrutura mais complexa e formal, geralmente empregando XML para troca de mensagens. Embora SOAP ofereça maior segurança e suporte a transações, REST é considerado mais leve, flexível e fácil de usar, tornando-se uma escolha mais comum em novas aplicações web.
 
-Em comparação com SOAP, REST é considerado mais leve e flexível, pois utiliza métodos HTTP simples (GET, POST, PUT, DELETE) e URLs para expor recursos e permitir a interação dos clientes. Além disso, REST é projetado para ser escalável e fácil de usar, tornando-o mais adequado para aplicações web modernas.
+ **4.2.	REST vs GraphQL:** GraphQL, por outro lado, é um estilo arquitetural que permite aos clientes especificar exatamente quais dados precisam, ao invés de receber uma resposta pré-definida como ocorre em REST. Enquanto REST segue uma abordagem mais simples e fácil de implementar, GraphQL é mais poderoso e flexível em termos de personalização de respostas, permitindo ao cliente solicitar dados de forma mais eficiente. No entanto, essa flexibilidade pode aumentar a complexidade da implementação e manutenção da API, especialmente em grandes aplicações.
 
-### REST vs GraphQL
+## 5 CONCLUSÃO
+A arquitetura REST foi de grande ajuda no desenvolvimento de APIs, pois oferece uma abordagem simples, escalável e compatível com a forma que a web trabalha no momento. Seus princípios fundamentais tornam REST uma escolha popular para construir sistemas distribuídos e serviços web, fazendo com que seja muito adotada para novos projetos, o que reflete sua eficácia em aplicações web modernas.
 
-Já em comparação com GraphQL, REST é visto como mais simples e fácil de implementar, mas menos flexível em termos de personalização de respostas. GraphQL, por sua vez, é mais poderoso e flexível, porém pode ser mais complexo de implementar e gerenciar.
+## 6 REFERENCIAS BIBLIOGRÁFICAS
+LIMA, Guilherme. REST: Conceito e fundamentos, 2020. Disponível em:[ https://www.alura.com.br/artigos/rest-conceito-e-fundamentos](https://www.alura.com.br/artigos/rest-conceito-e-fundamentos). Acesso em: 26 out. 2024.
 
-## Referências
+Sousa, Ivan: Saiba o que é REST (Representational State Transfer) e como usá-lo neste tutorial, 2020. Disponível em: https://rockcontent.com/br/blog/rest/. Acesso em: 26 out. 2024.
 
-- Fielding, R. T. (2000). *Architectural Styles and the Design of Network-based Software Architectures*. Tese de doutorado, University of California, Irvine.
-- *RESTful Web Services*. (s.d.). Recuperado de [O'Reilly](https://www.oreilly.com/library/view/restful-web-services/9780596529260/)
-- *GraphQL vs REST: Choosing the Right Protocol for Your Web APIs*. (s.d.). Recuperado de [ProgrammableWeb](https://www.programmableweb.com/news/graphql-vs-rest-choosing-right-protocol-your-web-apis/brief/2019/07/25)
+Ferreira, Willian: Estruturação de Aplicações Distribuídas com a Arquitetura REST, 2016. Disponível em: https://seer.uniacademia.edu.br/index.php/cesi/article/view/812. Acesso em:  26 out 2024.
+
+Junior, Antonio: ARQUITETURA REST API E DESENVOLVIMENTO DE UMA APLICAÇÃO WEB SERVICE. 2019. Disponível em: https://raam.alcidesmaya.com.br/index.php/projetos/article/view/97. Acesso em: 26 out. 2024.
